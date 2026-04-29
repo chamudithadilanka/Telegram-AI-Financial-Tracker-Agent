@@ -1,0 +1,24 @@
+# # Core notebook runtime
+# ipykernel
+# ipython
+
+# # App dependencies
+# gradio>=4.0.0
+# openai>=1.0.0
+# python-dotenv
+# tiktoken
+
+# # Web / scraping / requests
+# requests
+# beautifulsoup4
+
+# # Optional (safe to include if used elsewhere)
+# sqlite3
+python-telegram-bot>=20.0
+openai>=1.0.0
+gradio>=4.0.0
+python-dotenv>=1.0.0
+tiktoken
+requests
+beautifulsoup4
+ipykernel
