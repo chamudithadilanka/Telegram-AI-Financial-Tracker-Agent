@@ -1,4 +1,5 @@
-<img width="633" height="742" alt="image" src="https://github.com/user-attachments/assets/c8196bfd-9e68-47ca-826a-f92279b05c0f" />
+<img width="225" height="225" alt="images" src="https://github.com/user-attachments/assets/687fd1e1-d26c-4c63-974f-8a90f4786efa" />
+
 
 # 💰 Telegram AI Personal Finance Tracker Bot
 
